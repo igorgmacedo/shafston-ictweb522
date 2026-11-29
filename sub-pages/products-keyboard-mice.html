@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Keyboard &amp; Mice</title>
+  <link rel="icon" href="../images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="../index.html">Home</a>
+      <a href="../products.html" class="active">Products</a>
+      <a href="../register.html">Register</a>
+      <a href="../about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="../products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../products.html">&larr; Back to All Products</a>
+        </nav>
+        <h1>Keyboard and mice</h1>
+        <p>Tactile mechanical keyboards, ergonomic wireless mice, and productivity desktop combos.</p>
+      </section>
+
+      <section class="product-grid" aria-label="Keyboard and Mice Products">
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_keyboard_and_mice.svg" alt="KeyCraft TKL Mechanical Keyboard">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-INP-401</span>
+            <h2>KeyCraft TKL Mechanical Keyboard</h2>
+            <p>Hot-swappable tactile switches, PBT keycaps, white LED backlight, and detachable braided USB-C cable.</p>
+            <div class="product-footer">
+              <span class="product-price">$149.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="KeyCraft TKL Mechanical Keyboard" data-price="149">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_keyboard_and_mice.svg" alt="ErgoGlide Pro Wireless Mouse">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-INP-402</span>
+            <h2>ErgoGlide Pro Wireless Mouse</h2>
+            <p>Contoured thumb rest, MagSpeed scroll wheel, multi-device Bluetooth/USB receiver, and USB-C fast charge.</p>
+            <div class="product-footer">
+              <span class="product-price">$129.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="ErgoGlide Pro Wireless Mouse" data-price="129">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_keyboard_and_mice.svg" alt="SlimType Wireless Office Combo">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-INP-403</span>
+            <h2>SlimType Wireless Keyboard &amp; Mouse Combo</h2>
+            <p>Whisper-quiet low-profile full-size keyboard paired with a silent-click ambidextrous optical mouse.</p>
+            <div class="product-footer">
+              <span class="product-price">$79.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="SlimType Wireless Keyboard & Mouse Combo" data-price="79">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_keyboard_and_mice.svg" alt="SwiftPulse 58g Ultralight Gaming Mouse">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-INP-404</span>
+            <h2>SwiftPulse 58g Ultralight Gaming Mouse</h2>
+            <p>26,000 DPI optical sensor, zero-lag 2.4GHz wireless connection, and PTFE low-friction glide feet.</p>
+            <div class="product-footer">
+              <span class="product-price">$139.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="SwiftPulse 58g Ultralight Gaming Mouse" data-price="139">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+
+  <script src="../js/search.js"></script>
+</body>
+</html>

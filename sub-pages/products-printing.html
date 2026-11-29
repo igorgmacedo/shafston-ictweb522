@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Printing &amp; Scanning</title>
+  <link rel="icon" href="../images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="../index.html">Home</a>
+      <a href="../products.html" class="active">Products</a>
+      <a href="../register.html">Register</a>
+      <a href="../about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="../products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../products.html">&larr; Back to All Products</a>
+        </nav>
+        <h1>Printing &amp; scanning</h1>
+        <p>Monochrome and colour laser printers, refillable ink tank multifunction units, and high-speed scanners.</p>
+      </section>
+
+      <section class="product-grid" aria-label="Printing and Scanning Products">
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_printing_and_scanning.svg" alt="LaserJet Pro Duplex Mono Printer">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-PRT-901</span>
+            <h2>LaserJet Pro Wi-Fi Mono Laser Printer</h2>
+            <p>Fast 34 ppm automatic duplex printing, 250-sheet paper tray, and mobile AirPrint / Mopria support.</p>
+            <div class="product-footer">
+              <span class="product-price">$249.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="LaserJet Pro Wi-Fi Mono Laser Printer" data-price="249">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_printing_and_scanning.svg" alt="EcoTank 4-in-1 Colour Multifunction">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-PRT-902</span>
+            <h2>EcoTank 4-in-1 Colour Multifunction</h2>
+            <p>Cartridge-free refillable ink tanks with up to 2 years of ink included, ADF scanner, and wireless print.</p>
+            <div class="product-footer">
+              <span class="product-price">$399.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="EcoTank 4-in-1 Colour Multifunction" data-price="399">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_printing_and_scanning.svg" alt="DocuScan Duplex Sheetfed Scanner">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-PRT-903</span>
+            <h2>DocuScan Duplex Sheetfed Document Scanner</h2>
+            <p>Scans 35 pages per minute double-sided directly to searchable PDF, cloud drives, or USB-C.</p>
+            <div class="product-footer">
+              <span class="product-price">$329.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="DocuScan Duplex Sheetfed Document Scanner" data-price="329">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_printing_and_scanning.svg" alt="LabelMate Thermal Shipping Printer">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-PRT-904</span>
+            <h2>LabelMate 4x6" Thermal Shipping Printer</h2>
+            <p>Ink-free direct thermal desktop printer for Australia Post, courier labels, and warehouse barcodes.</p>
+            <div class="product-footer">
+              <span class="product-price">$189.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="LabelMate 4x6 Thermal Shipping Printer" data-price="189">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+
+  <script src="../js/search.js"></script>
+</body>
+</html>

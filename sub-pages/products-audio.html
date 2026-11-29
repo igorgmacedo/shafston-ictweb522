@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Audio</title>
+  <link rel="icon" href="../images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="../index.html">Home</a>
+      <a href="../products.html" class="active">Products</a>
+      <a href="../register.html">Register</a>
+      <a href="../about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="../products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../products.html">&larr; Back to All Products</a>
+        </nav>
+        <h1>Audio</h1>
+        <p>Studio headphones, desktop speakers, and broadcast microphones built for clear sound at work and play.</p>
+      </section>
+
+      <section class="product-grid" aria-label="Audio Products">
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_audio.svg" alt="Computer Force Studio ANC Headphones">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-AUD-101</span>
+            <h2>Studio Pro ANC Wireless Headphones</h2>
+            <p>Active noise cancellation, 40-hour battery life, and low-latency USB-C or Bluetooth 5.3 audio.</p>
+            <div class="product-footer">
+              <span class="product-price">$249.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="Studio Pro ANC Wireless Headphones" data-price="249">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_audio.svg" alt="AcousticCore 2.0 Desktop Speakers">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-AUD-102</span>
+            <h2>AcousticCore 2.0 Desktop Speakers</h2>
+            <p>Compact matte-black stereo monitors with crisp midrange clarity and front-panel volume control.</p>
+            <div class="product-footer">
+              <span class="product-price">$139.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="AcousticCore 2.0 Desktop Speakers" data-price="139">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_audio.svg" alt="VoiceCast USB-C Condenser Microphone">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-AUD-103</span>
+            <h2>VoiceCast USB-C Condenser Microphone</h2>
+            <p>Cardioid pickup pattern with built-in pop filter, zero-latency headphone jack, and weighted desk stand.</p>
+            <div class="product-footer">
+              <span class="product-price">$119.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="VoiceCast USB-C Condenser Microphone" data-price="119">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_audio.svg" alt="PulseLite Wireless Gaming Headset">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-AUD-104</span>
+            <h2>PulseLite 2.4GHz Wireless Headset</h2>
+            <p>Ultra-lightweight 240g frame, memory-foam ear cushions, and detachable noise-isolating boom mic.</p>
+            <div class="product-footer">
+              <span class="product-price">$169.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="PulseLite 2.4GHz Wireless Headset" data-price="169">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+
+  <script src="../js/search.js"></script>
+</body>
+</html>

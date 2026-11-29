@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Graphics Cards</title>
+  <link rel="icon" href="../images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="../index.html">Home</a>
+      <a href="../products.html" class="active">Products</a>
+      <a href="../register.html">Register</a>
+      <a href="../about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="../products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../products.html">&larr; Back to All Products</a>
+        </nav>
+        <h1>Graphics cards</h1>
+        <p>High-performance GPUs for 4K gaming, 3D rendering, video editing, and AI workstation acceleration.</p>
+      </section>
+
+      <section class="product-grid" aria-label="Graphics Cards Products">
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_graphics_cards.svg" alt="GeForce RTX 4060 Dual OC 8GB">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-GPU-301</span>
+            <h2>GeForce RTX 4060 Dual OC 8GB</h2>
+            <p>Efficient dual-fan PCIe 4.0 graphics card with DLSS 3 frame generation and ray tracing for 1080p/1440p.</p>
+            <div class="product-footer">
+              <span class="product-price">$499.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="GeForce RTX 4060 Dual OC 8GB" data-price="499">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_graphics_cards.svg" alt="GeForce RTX 4070 Super Triple Fan 12GB">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-GPU-302</span>
+            <h2>GeForce RTX 4070 Super 12GB</h2>
+            <p>12GB GDDR6X memory, triple-axial cooling shroud, and 3x DisplayPort 1.4a + HDMI 2.1 outputs.</p>
+            <div class="product-footer">
+              <span class="product-price">$979.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="GeForce RTX 4070 Super 12GB" data-price="979">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_graphics_cards.svg" alt="Radeon RX 7800 XT Gaming 16GB">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-GPU-303</span>
+            <h2>Radeon RX 7800 XT Gaming 16GB</h2>
+            <p>16GB GDDR6 VRAM with reinforced metal backplate, ideal for high-refresh 1440p gaming and content creation.</p>
+            <div class="product-footer">
+              <span class="product-price">$829.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="Radeon RX 7800 XT Gaming 16GB" data-price="829">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_graphics_cards.svg" alt="GeForce RTX 4080 Super Studio 16GB">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-GPU-304</span>
+            <h2>GeForce RTX 4080 Super Studio 16GB</h2>
+            <p>Flagship vapor-chamber cooling, NVIDIA Studio drivers, and 16GB GDDR6X for demanding 4K workflows.</p>
+            <div class="product-footer">
+              <span class="product-price">$1,749.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="GeForce RTX 4080 Super Studio 16GB" data-price="1749">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+
+  <script src="../js/search.js"></script>
+</body>
+</html>

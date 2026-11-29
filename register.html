@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Register</title>
+  <link rel="icon" href="images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/search.js"></script>
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="index.html">
+      <img src="images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="register.html" class="active">Register</a>
+      <a href="about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <h1>Registration Form</h1>
+        <p>Please complete the following form to register for an account on our website.</p>
+      </section>
+
+      <section>
+        <form action="register.php" method="POST" class="registration-form">
+          <fieldset>
+            <p class="form-note">Fields marked with <strong>*</strong> are required.</p>
+
+            <!-- Account Info -->
+            <label for="username">Username *</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password *</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="confirm-password">Confirm Password *</label>
+            <input type="password" id="confirm-password" name="confirm_password" required>
+
+            <!-- Personal Info -->
+            <label for="first-name">First name *</label>
+            <input type="text" id="first-name" name="first_name" required>
+
+            <label for="surname">Surname *</label>
+            <input type="text" id="surname" name="surname" required>
+
+            <label for="gender">Gender *</label>
+            <select id="gender" name="gender" required>
+              <option value="">Select</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob">
+
+            <!-- Address Info -->
+            <label for="address">Address *</label>
+            <input type="text" id="address" name="address" required>
+
+            <label for="suburb">Suburb *</label>
+            <input type="text" id="suburb" name="suburb" required>
+
+            <label for="postcode">Postcode *</label>
+            <input type="text" id="postcode" name="postcode" pattern="\d{4}" maxlength="4" placeholder="e.g. 4101" required>
+
+            <label for="state">State *</label>
+            <select id="state" name="state" required>
+              <option value="">Select</option>
+              <option value="ACT">ACT</option>
+              <option value="NSW">NSW</option>
+              <option value="NT">NT</option>
+              <option value="QLD">QLD</option>
+              <option value="SA">SA</option>
+              <option value="TAS">TAS</option>
+              <option value="VIC">VIC</option>
+              <option value="WA">WA</option>
+            </select>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="e.g. 0412345678">
+
+            <!-- Actions -->
+            <div class="form-actions">
+              <button type="reset">Clear</button>
+              <button type="submit" class="hover-arrow">Register</button>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+    
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="index.html">
+      <img src="images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Products</title>
+  <link rel="icon" href="images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/search.js"></script>
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="index.html">
+      <img src="images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="register.html">Register</a>
+      <a href="about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <h1>Products we sell</h1>
+        <p>Computer Force sells products in the following categories:</p>
+      </section>
+
+      <section class="category-list">
+        <article id="audio" class="category-item">
+          <a href="sub-pages/products-audio.html" class="category-link" aria-label="Audio category">
+            <img src="images/products_audio.svg" alt="Audio">
+          </a>
+          <h2>Audio</h2>
+        </article>
+
+        <article id="computers" class="category-item">
+          <a href="sub-pages/products-computers.html" class="category-link" aria-label="Computers category">
+            <img src="images/products_computers.svg" alt="Computers">
+          </a>
+          <h2>Computers</h2>
+        </article>
+
+        <article id="graphics_cards" class="category-item">
+          <a href="sub-pages/products-graphics-cards.html" class="category-link" aria-label="Graphics cards category">
+            <img src="images/products_graphics_cards.svg" alt="Graphics cards">
+          </a>
+          <h2>Graphics cards</h2>
+        </article>
+
+        <article id="keyboard_and_mice" class="category-item">
+          <a href="sub-pages/products-keyboard-mice.html" class="category-link" aria-label="Keyboard and mice category">
+            <img src="images/products_keyboard_and_mice.svg" alt="Keyboard and mice">
+          </a>
+          <h2>Keyboard and mice</h2>
+        </article>
+
+        <article id="laptops" class="category-item">
+          <a href="sub-pages/products-laptops.html" class="category-link" aria-label="Laptops category">
+            <img src="images/products_laptops.svg" alt="Laptops">
+          </a>
+          <h2>Laptops</h2>
+        </article>
+
+        <article id="monitors" class="category-item">
+          <a href="sub-pages/products-monitors.html" class="category-link" aria-label="Monitors category">
+            <img src="images/products_monitors.svg" alt="Monitors">
+          </a>
+          <h2>Monitors</h2>
+        </article>
+
+        <article id="networking" class="category-item">
+          <a href="sub-pages/products-networking.html" class="category-link" aria-label="Networking category">
+            <img src="images/products_networking.svg" alt="Networking">
+          </a>
+          <h2>Networking</h2>
+        </article>
+
+        <article id="peripherals" class="category-item">
+          <a href="sub-pages/products-peripherals.html" class="category-link" aria-label="Peripherals category">
+            <img src="images/products_peripherals.svg" alt="Peripherals">
+          </a>
+          <h2>Peripherals</h2>
+        </article>
+
+        <article id="printing" class="category-item">
+          <a href="sub-pages/products-printing.html" class="category-link" aria-label="Printing &amp; scanning category">
+            <img src="images/products_printing_and_scanning.svg" alt="Printing &amp; scanning">
+          </a>
+          <h2>Printing &amp; scanning</h2>
+        </article>
+
+        <article id="software" class="category-item">
+          <a href="sub-pages/products-software.html" class="category-link" aria-label="Software category">
+            <img src="images/products_software.svg" alt="Software">
+          </a>
+          <h2>Software</h2>
+        </article>
+
+        <article id="storage" class="category-item">
+          <a href="sub-pages/products-storage.html" class="category-link" aria-label="Storage category">
+            <img src="images/products_storage.svg" alt="Storage">
+          </a>
+          <h2>Storage</h2>
+        </article>
+
+        <article id="tablets" class="category-item">
+          <a href="sub-pages/products-tablets.html" class="category-link" aria-label="Tablets category">
+            <img src="images/products_tablets.svg" alt="Tablets">
+          </a>
+          <h2>Tablets</h2>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="index.html">
+      <img src="images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+</body>
+</html>

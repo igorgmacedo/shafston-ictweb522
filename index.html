@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Home Page</title>
+  <link rel="icon" href="images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/search.js"></script>
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="index.html">
+      <img src="images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="register.html">Register</a>
+      <a href="about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <section class="hero" aria-label="Featured Hardware Banner">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-tag">NEW ARRIVALS // 2026</span>
+        <p class="hero-title">High-Performance Hardware, Built for Work &amp; Play.</p>
+        <p class="hero-subtitle">Explore desktops, ultrabooks, monitors, and peripherals backed by local expert support.</p>
+        <a href="products.html" class="hero-cta hover-arrow">Browse All Products</a>
+      </div>
+      <div class="hero-media">
+        <img src="images/banner-computer-force-home.jpg" alt="Computer Force Workstation Setup">
+      </div>
+    </div>
+  </section>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <h1>Welcome to Computer Force</h1>
+        <p>Computer Force is your online expert in all things computing.</p>
+      </section>
+
+      <section class="category-list">
+        <article class="category-item">
+          <a href="products.html#computers" class="category-link" aria-label="Go to Computers section on Products page">
+            <img src="images/category_computers.svg" alt="Computers">
+          </a>
+          <h2>Computers</h2>
+        </article>
+
+        <article class="category-item">
+          <a href="products.html#laptops" class="category-link" aria-label="Go to Laptops section on Products page">
+            <img src="images/category_laptops.svg" alt="Laptops">
+          </a>
+          <h2>Laptops</h2>
+        </article>
+
+        <article class="category-item">
+          <a href="products.html#monitors" class="category-link" aria-label="Go to Monitors section on Products page">
+            <img src="images/category_monitors.svg" alt="Monitors">
+          </a>
+          <h2>Monitors</h2>
+        </article>
+
+        <article class="category-item">
+          <a href="products.html#printing" class="category-link" aria-label="Go to Printing &amp; scanning section on Products page">
+            <img src="images/category_printing.svg" alt="Printing &amp; scanning">
+          </a>
+          <h2>Printing &amp; scanning</h2>
+        </article>
+
+        <article class="category-item">
+          <a href="products.html#software" class="category-link" aria-label="Go to Software section on Products page">
+            <img src="images/category_software.svg" alt="Software">
+          </a>
+          <h2>Software</h2>
+        </article>
+
+        <article class="category-item">
+          <a href="products.html#tablets" class="category-link" aria-label="Go to Tablets section on Products page">
+            <img src="images/category_tablets.svg" alt="Tablets">
+          </a>
+          <h2>Tablets</h2>
+        </article>
+      </section>
+      
+      <section class="home-overview" aria-label="Why Choose Computer Force">
+        <h2>Australia's Trusted Online Computing Partner</h2>
+        <p>
+          Operating out of Parramatta in western Sydney, <strong>Computer Force</strong> connects Australian households, students, and businesses with brand-name hardware, software, and expert technical solutions.
+        </p>
+        <p>
+          Whether you are investing in a complete desktop workstation, a lightweight ultrabook, or individual upgrade components, every order is backed by our core commitments:
+        </p>
+        <ul class="overview-highlights">
+          <li><strong>Extensive Range:</strong> Carefully sourced stock across 12 specialised categories, from graphics cards and monitors to networking and tablets.</li>
+          <li><strong>Fast, Reliable Dispatch:</strong> Streamlined warehouse packing and nationwide delivery straight to your door.</li>
+          <li><strong>Ethical &amp; Transparent Service:</strong> Honest pricing, sustainable business practices, and responsive local support that exceeds expectations.</li>
+        </ul>
+      </section>
+      
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+    
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="index.html">
+      <img src="images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+</body>
+</html>

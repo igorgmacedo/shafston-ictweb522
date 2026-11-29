@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Checkout</title>
+  <link rel="icon" href="images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="index.html">
+      <img src="images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="register.html">Register</a>
+      <a href="about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="cart.html">&larr; Back to Shopping Cart</a>
+        </nav>
+        <h1>Checkout</h1>
+        <p>Enter your Australian delivery details and payment information to complete your order.</p>
+      </section>
+
+      <!-- Empty Cart Guard -->
+      <section id="checkout-empty-state" class="cart-empty" style="margin-top: 32px;" hidden>
+        <h2>There are no items in your cart to check out.</h2>
+        <p>Add products to your cart before proceeding to checkout.</p>
+        <a href="products.html" class="hero-cta hover-arrow">Browse Products</a>
+      </section>
+
+      <!-- Active Checkout Layout -->
+      <section id="checkout-active-state" class="checkout-layout" hidden>
+        <form id="checkout-form" class="registration-form checkout-form">
+          <fieldset>
+            <h2>1. Delivery Details</h2>
+            <p class="form-note">Fields marked with <strong>*</strong> are required. Free Australia-wide shipping from our Parramatta warehouse.</p>
+
+            <label for="chk-fullname">Full Name *</label>
+            <input type="text" id="chk-fullname" name="fullname" placeholder="e.g. Alex Taylor" required>
+
+            <label for="chk-email">Email Address (for Tax Invoice) *</label>
+            <input type="email" id="chk-email" name="email" placeholder="e.g. alex@example.com.au" required>
+
+            <label for="chk-phone">Phone Number *</label>
+            <input type="tel" id="chk-phone" name="phone" pattern="[0-9]{10}" placeholder="e.g. 0412345678" required>
+
+            <label for="chk-address">Street Address *</label>
+            <input type="text" id="chk-address" name="address" placeholder="e.g. 100 Main Road" required>
+
+            <div class="checkout-row-3">
+              <div>
+                <label for="chk-suburb">Suburb *</label>
+                <input type="text" id="chk-suburb" name="suburb" placeholder="e.g. Parramatta" required>
+              </div>
+
+              <div>
+                <label for="chk-state">State *</label>
+                <select id="chk-state" name="state" required>
+                  <option value="">Select</option>
+                  <option value="ACT">ACT</option>
+                  <option value="NSW">NSW</option>
+                  <option value="NT">NT</option>
+                  <option value="QLD">QLD</option>
+                  <option value="SA">SA</option>
+                  <option value="TAS">TAS</option>
+                  <option value="VIC">VIC</option>
+                  <option value="WA">WA</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="chk-postcode">Postcode *</label>
+                <input type="text" id="chk-postcode" name="postcode" pattern="\d{4}" maxlength="4" placeholder="e.g. 4101" required>
+              </div>
+            </div>
+
+            <h2 style="margin-top: 28px;">2. Payment Details</h2>
+
+            <label for="chk-cardname">Name on Card *</label>
+            <input type="text" id="chk-cardname" name="cardname" required>
+
+            <label for="chk-cardnumber">Card Number *</label>
+            <input type="text" id="chk-cardnumber" name="cardnumber" inputmode="numeric" maxlength="19" placeholder="0000 0000 0000 0000" required>
+
+            <div class="checkout-row-2">
+              <div>
+                <label for="chk-expiry">Expiry Date (MM/YY) *</label>
+                <input type="text" id="chk-expiry" name="expiry" pattern="(0[1-9]|1[0-2])\/\d{2}" maxlength="5" placeholder="MM/YY" required>
+              </div>
+
+              <div>
+                <label for="chk-cvv">Security Code (CVV) *</label>
+                <input type="text" id="chk-cvv" name="cvv" inputmode="numeric" pattern="\d{3,4}" maxlength="4" placeholder="123" required>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <a href="cart.html" class="button-secondary">Back to Cart</a>
+              <button type="submit" class="hover-arrow">Place Order</button>
+            </div>
+          </fieldset>
+        </form>
+
+        <!-- Order Summary Card -->
+        <div class="checkout-summary">
+          <h2>Order Summary</h2>
+          <ul id="checkout-items-list" class="checkout-items-list">
+            <!-- Populated dynamically -->
+          </ul>
+          <div class="cart-summary-rows">
+            <div class="summary-row">
+              <span>Shipping:</span>
+              <strong>FREE</strong>
+            </div>
+            <div class="summary-row">
+              <span>Includes GST (10%):</span>
+              <span id="checkout-gst">$0.00</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total Paid (AUD):</span>
+              <strong id="checkout-total">$0.00</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Order Confirmation Receipt -->
+      <section id="checkout-confirmation" class="about-section" hidden>
+        <span class="hero-tag">ORDER CONFIRMED</span>
+        <h2 style="margin-top: 12px;">Thank you for your order with Computer Force!</h2>
+        <p id="confirmation-details"></p>
+        <ul class="overview-highlights" id="confirmation-meta"></ul>
+        <div style="margin-top: 24px;">
+          <a href="index.html" class="hero-cta hover-arrow">Return to Home</a>
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" onclick="window.location.href='cart.html'" aria-label="View shopping cart">View Cart</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="index.html">
+      <img src="images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+
+  <script src="js/search.js"></script>
+</body>
+</html>

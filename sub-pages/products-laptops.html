@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Laptops</title>
+  <link rel="icon" href="../images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="../index.html">Home</a>
+      <a href="../products.html" class="active">Products</a>
+      <a href="../register.html">Register</a>
+      <a href="../about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="../products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../products.html">&larr; Back to All Products</a>
+        </nav>
+        <h1>Laptops</h1>
+        <p>Lightweight business ultrabooks, student notebooks, and mobile creator workstations with all-day battery.</p>
+      </section>
+
+      <section class="product-grid" aria-label="Laptops Products">
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_laptops.svg" alt="AeroBook 14 Business Ultrabook">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-LPT-501</span>
+            <h2>AeroBook 14" Business Ultrabook</h2>
+            <p>1.25kg magnesium-alloy chassis, Intel Core Ultra 7, 16GB RAM, 512GB SSD, and backlit keyboard.</p>
+            <div class="product-footer">
+              <span class="product-price">$1,399.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="AeroBook 14 Business Ultrabook" data-price="1399">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_laptops.svg" alt="CreatorPro 16 Studio Laptop">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-LPT-502</span>
+            <h2>CreatorPro 16" Studio Laptop</h2>
+            <p>16-inch 2.5K 120Hz colour-calibrated display, 32GB RAM, 1TB NVMe SSD, and RTX 4060 graphics.</p>
+            <div class="product-footer">
+              <span class="product-price">$2,199.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="CreatorPro 16 Studio Laptop" data-price="2199">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_laptops.svg" alt="CampusMate 15 Student Notebook">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-LPT-503</span>
+            <h2>CampusMate 15.6" Student Notebook</h2>
+            <p>AMD Ryzen 5 processor, 16GB memory, 512GB SSD, anti-glare Full HD screen, and USB-C fast charging.</p>
+            <div class="product-footer">
+              <span class="product-price">$849.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="CampusMate 15.6 Student Notebook" data-price="849">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_laptops.svg" alt="FlexTouch 13 2-in-1 Convertible">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-LPT-504</span>
+            <h2>FlexTouch 13" 2-in-1 Convertible</h2>
+            <p>360-degree hinge touchscreen laptop with active stylus support, 16GB RAM, and 12-hour battery life.</p>
+            <div class="product-footer">
+              <span class="product-price">$1,249.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="FlexTouch 13 2-in-1 Convertible" data-price="1249">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+
+  <script src="../js/search.js"></script>
+</body>
+</html>

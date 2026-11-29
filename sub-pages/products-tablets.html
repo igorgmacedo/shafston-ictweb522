@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Tablets</title>
+  <link rel="icon" href="../images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="../index.html">Home</a>
+      <a href="../products.html" class="active">Products</a>
+      <a href="../register.html">Register</a>
+      <a href="../about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="../products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../products.html">&larr; Back to All Products</a>
+        </nav>
+        <h1>Tablets</h1>
+        <p>Ultra-thin tablets, digital note-taking slates, and detachable keyboard folios for study, art, and travel.</p>
+      </section>
+
+      <section class="product-grid" aria-label="Tablets Products">
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_tablets.svg" alt="SlatePro 11 OLED Wi-Fi Tablet">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-TAB-1201</span>
+            <h2>SlatePro 11" OLED Wi-Fi Tablet (256GB)</h2>
+            <p>120Hz tandem OLED display, 8-core flagship chip, quad speakers, and magnetic stylus support.</p>
+            <div class="product-footer">
+              <span class="product-price">$949.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="SlatePro 11 OLED Wi-Fi Tablet (256GB)" data-price="949">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_tablets.svg" alt="NoteTab 10.9 Student Edition with Stylus">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-TAB-1202</span>
+            <h2>NoteTab 10.9" Tablet + Stylus Bundle</h2>
+            <p>128GB storage, low-latency pressure-sensitive pen included in box, and 13-hour video battery life.</p>
+            <div class="product-footer">
+              <span class="product-price">$549.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="NoteTab 10.9 Tablet + Stylus Bundle" data-price="549">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_tablets.svg" alt="WorkSlate 12.4 5G Tablet">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-TAB-1203</span>
+            <h2>WorkSlate 12.4" Wi-Fi + 5G Tablet</h2>
+            <p>Unlocked 5G cellular connectivity, 256GB storage, microSD expansion, and USB-C desktop display mode.</p>
+            <div class="product-footer">
+              <span class="product-price">$1,149.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="WorkSlate 12.4 Wi-Fi + 5G Tablet" data-price="1149">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="../images/products_tablets.svg" alt="PocketPad 8.3 Compact Reader Tablet">
+          </div>
+          <div class="product-info">
+            <span class="product-sku">SKU: CF-TAB-1204</span>
+            <h2>PocketPad 8.3" Compact Tablet (128GB)</h2>
+            <p>One-handed 295g lightweight metal design with anti-reflective laminated screen and Touch ID.</p>
+            <div class="product-footer">
+              <span class="product-price">$649.00</span>
+              <button type="button" class="add-to-cart hover-arrow" data-name="PocketPad 8.3 Compact Tablet (128GB)" data-price="649">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="../index.html">
+      <img src="../images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+
+  <script src="../js/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - Shopping Cart</title>
+  <link rel="icon" href="images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="index.html">
+      <img src="images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="register.html">Register</a>
+      <a href="about.html">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="products.html">&larr; Continue Shopping</a>
+        </nav>
+        <h1>Shopping Cart</h1>
+        <p>Review your selected items, update quantities, or proceed to checkout.</p>
+      </section>
+
+      <section class="cart-section" aria-label="Shopping Cart Items">
+        <div id="cart-empty-state" class="cart-empty" hidden>
+          <h2>Your shopping cart is currently empty.</h2>
+          <p>Explore our range of computers, laptops, monitors, audio gear, and software to add items to your order.</p>
+          <a href="products.html" class="hero-cta hover-arrow">Browse Products</a>
+        </div>
+
+        <div id="cart-filled-state" hidden>
+          <div class="cart-table-wrapper">
+            <table class="cart-table">
+              <thead>
+                <tr>
+                  <th scope="col">Product</th>
+                  <th scope="col">Unit Price</th>
+                  <th scope="col">Quantity</th>
+                  <th scope="col">Total</th>
+                  <th scope="col"><span class="sr-only">Remove</span></th>
+                </tr>
+              </thead>
+              <tbody id="cart-items-body">
+                <!-- Populated dynamically from localStorage -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="cart-summary-box">
+            <div class="cart-summary-rows">
+              <div class="summary-row">
+                <span>Items in Cart:</span>
+                <strong id="summary-count">0</strong>
+              </div>
+              <div class="summary-row">
+                <span>Shipping (Australia-wide):</span>
+                <strong id="summary-shipping">FREE</strong>
+              </div>
+              <div class="summary-row">
+                <span>Includes GST (10%):</span>
+                <span id="summary-gst">$0.00</span>
+              </div>
+              <div class="summary-row summary-total">
+                <span>Order Total (AUD):</span>
+                <strong id="summary-total">$0.00</strong>
+              </div>
+            </div>
+
+            <div class="cart-actions">
+              <button type="button" id="cart-page-clear" class="clear-cart-btn">Clear Cart</button>
+              <a href="checkout.html" class="cta-checkout hover-arrow">Proceed to Checkout</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" onclick="window.location.href='checkout.html'" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="index.html">
+      <img src="images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+
+  <script src="js/search.js"></script>
+</body>
+</html>

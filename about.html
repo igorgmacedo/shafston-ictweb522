@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Force - About</title>
+  <link rel="icon" href="images/computer_force_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/search.js"></script>
+</head>
+<body>
+  <header>
+    <h2 class="computer-force-title">Computer Force</h2>
+    <a href="index.html">
+      <img src="images/computer_force_logo_522.svg" alt="Computer Force Logo">
+    </a>
+  </header>
+
+  <nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+      <span class="hamburger-bars" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <div class="nav-left" id="primary-menu">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="register.html">Register</a>
+      <a href="about.html" class="active">About</a>
+    </div>
+
+    <div class="nav-right">
+      <form class="search-form" action="products.html" method="get" role="search">
+        <input type="search" id="site-search" name="q" placeholder="Search..." aria-label="Search products and categories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <div class="content">
+    <main>
+      <section class="main">
+        <h1>About Computer Force</h1>
+        <p>Computer Force is a brand-new start-up company designed to provide first-class service to its customers. Based in Parramatta in Sydney, Computer Force provides top-class computing products at bargain prices throughout Australia.</p>
+      </section>
+
+      <section class="about-section" aria-label="Our Goals">
+        <h2>Our goals are:</h2>
+        <ul class="overview-highlights">
+          <li>To become Australia’s most well-known and respected hardware and software, provider</li>
+          <li>To create a service-based organisation whose goal is to exceed customer's expectations</li>
+          <li>To provide a smooth, efficient, and transparent sales process</li>
+        </ul>
+      </section>
+
+      <section class="about-section" aria-label="Contact Details">
+        <h2>Contact Us</h2>
+        <p>You can contact us using the following methods:</p>
+        <ul class="overview-highlights">
+          <li><strong>Address:</strong> 100 Main Road, Parramatta, NSW 20150</li>
+          <li><strong>Email:</strong> <a href="mailto:info@computerforce.com.au" class="about-link">info@computerforce.com.au</a></li>
+          <li><strong>Phone:</strong> <a href="tel:0244445555" class="about-link">02 4444 5555</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Purchases</h2>
+      <table>
+        <tr>
+          <td id="cart-count">0 items.</td>
+          <td id="cart-subtotal">Cart sub-total: $0.</td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button class="hover-arrow" type="button" aria-label="Proceed to checkout">Go to Checkout</button>
+            <button type="button" id="clear-cart-btn" class="clear-cart-btn" hidden>Clear Cart</button>
+          </td>
+        </tr>
+      </table>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>Copyright &copy; 2026 • <strong>Igor Macedo</strong> • ICTWEB522</p>
+    <a href="index.html">
+      <img src="images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
+    </a>
+  </footer>
+</body>
+</html>
