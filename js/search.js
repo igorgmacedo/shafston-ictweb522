@@ -383,5 +383,178 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   initCheckoutPage();
+
+  // Registration Form Validation & Client-Side Confirmation
+  const initRegistrationForm = () => {
+    const regForm = document.getElementById("registration-form");
+    const confirmCard = document.getElementById("register-confirmation");
+    if (!regForm || !confirmCard) return;
+
+    const statePostcodeRanges = {
+      ACT: [[200, 299], [2600, 2618], [2900, 2920]],
+      NSW: [[1000, 2599], [2619, 2899], [2921, 2999]],
+      NT: [[800, 999]],
+      QLD: [[4000, 4999], [9000, 9999]],
+      SA: [[5000, 5999]],
+      TAS: [[7000, 7999]],
+      VIC: [[3000, 3999], [8000, 8999]],
+      WA: [[6000, 6999]],
+    };
+
+    const isPostcodeValidForState = (postcode, state) => {
+      const num = Number(postcode);
+      const ranges = statePostcodeRanges[state];
+      if (!ranges || Number.isNaN(num)) return false;
+      return ranges.some(([min, max]) => num >= min && num <= max);
+    };
+
+    const setFieldError = (fieldId, message) => {
+      const input = document.getElementById(fieldId);
+      const errEl = document.getElementById(`err-${fieldId}`);
+      if (!input || !errEl) return;
+
+      if (message) {
+        input.classList.add("input-invalid");
+        input.setAttribute("aria-invalid", "true");
+        errEl.textContent = message;
+      } else {
+        input.classList.remove("input-invalid");
+        input.removeAttribute("aria-invalid");
+        errEl.textContent = "";
+      }
+    };
+
+    const clearAllErrors = () => {
+      regForm.querySelectorAll("input, select").forEach((el) => {
+        if (el.id) setFieldError(el.id, "");
+      });
+    };
+
+    // Strip non-digits on postcode and phone while typing
+    const postcodeInput = document.getElementById("postcode");
+    postcodeInput?.addEventListener("input", () => {
+      postcodeInput.value = postcodeInput.value.replace(/\D/g, "").slice(0, 4);
+    });
+
+    const phoneInput = document.getElementById("phone");
+    phoneInput?.addEventListener("input", () => {
+      phoneInput.value = phoneInput.value.replace(/\D/g, "").slice(0, 10);
+    });
+
+    regForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      clearAllErrors();
+
+      let isValid = true;
+      let firstInvalidEl = null;
+
+      const fail = (id, msg) => {
+        setFieldError(id, msg);
+        isValid = false;
+        if (!firstInvalidEl) firstInvalidEl = document.getElementById(id);
+      };
+
+      const username = document.getElementById("username").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+      const confirmPassword = document.getElementById("confirm-password").value;
+      const firstName = document.getElementById("first-name").value.trim();
+      const surname = document.getElementById("surname").value.trim();
+      const dob = document.getElementById("dob").value;
+      const address = document.getElementById("address").value.trim();
+      const suburb = document.getElementById("suburb").value.trim();
+      const postcode = postcodeInput.value.trim();
+      const state = document.getElementById("state").value;
+      const phone = phoneInput.value.trim();
+
+      if (!/^[A-Za-z0-9_]{4,20}$/.test(username)) {
+        fail("username", "Username must be 4–20 characters using letters, numbers, or underscores.");
+      }
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+        fail("email", "Please enter a valid email address (e.g. alex@example.com.au).");
+      }
+
+      if (!/^(?=.*[A-Z])(?=.*\d).{8,}$/.test(password)) {
+        fail("password", "Password must be at least 8 characters and include 1 uppercase letter and 1 number.");
+      }
+
+      if (!confirmPassword || confirmPassword !== password) {
+        fail("confirm-password", "Passwords do not match.");
+      }
+
+      if (!/^[A-Za-zÀ-ÖØ-öø-ÿ\s'-]{2,40}$/.test(firstName)) {
+        fail("first-name", "Please enter a valid first name (at least 2 letters).");
+      }
+
+      if (!/^[A-Za-zÀ-ÖØ-öø-ÿ\s'-]{2,40}$/.test(surname)) {
+        fail("surname", "Please enter a valid surname (at least 2 letters).");
+      }
+
+      if (dob) {
+        const birthDate = new Date(dob);
+        const minAgeDate = new Date();
+        minAgeDate.setFullYear(minAgeDate.getFullYear() - 16);
+        if (birthDate > minAgeDate) {
+          fail("dob", "You must be at least 16 years old to register.");
+        }
+      }
+
+      if (address.length < 5) {
+        fail("address", "Please enter your full street address.");
+      }
+
+      if (suburb.length < 2) {
+        fail("suburb", "Please enter your suburb.");
+      }
+
+      if (!state) {
+        fail("state", "Please select an Australian state or territory.");
+      }
+
+      if (!/^\d{4}$/.test(postcode)) {
+        fail("postcode", "Please enter a valid 4-digit Australian postcode.");
+      } else if (state && !isPostcodeValidForState(postcode, state)) {
+        fail("postcode", `Postcode ${postcode} does not match ${state}.`);
+      }
+
+      if (phone && !/^0\d{9}$/.test(phone)) {
+        fail("phone", "Phone number must be 10 digits starting with 0 (e.g. 0412345678).");
+      }
+
+      if (!isValid) {
+        firstInvalidEl?.focus();
+        return;
+      }
+
+      // Show confirmation card
+      const memberId = `CFM-${Math.floor(10000 + Math.random() * 90000)}`;
+      document.getElementById("reg-confirmation-details").innerHTML =
+        `Thank you, <strong>${escapeHtml(firstName)} ${escapeHtml(surname)}</strong>! Your Computer Force member account (<strong>${memberId}</strong>) has been registered.`;
+
+      document.getElementById("reg-confirmation-meta").innerHTML = `
+        <li><strong>Username:</strong> ${escapeHtml(username)}</li>
+        <li><strong>Email:</strong> ${escapeHtml(email)}</li>
+        <li><strong>Registered Address:</strong> ${escapeHtml(address)}, ${escapeHtml(suburb)} ${escapeHtml(state)} ${escapeHtml(postcode)}</li>
+      `;
+
+      regForm.hidden = true;
+      confirmCard.hidden = false;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("register-reset-btn")?.addEventListener("click", () => {
+      clearAllErrors();
+    });
+
+    document.getElementById("register-another-btn")?.addEventListener("click", () => {
+      regForm.reset();
+      clearAllErrors();
+      confirmCard.hidden = true;
+      regForm.hidden = false;
+    });
+  };
+
+  initRegistrationForm();
   
 });
