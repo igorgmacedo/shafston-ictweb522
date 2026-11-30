@@ -807,6 +807,27 @@ a:target,
 }
 
 /* ===============================================
+   REGISTRATION VALIDATION & CONFIRMATION
+   =============================================== */
+#register-confirmation[hidden] {
+  display: none;
+}
+
+.field-error {
+  display: block;
+  min-height: 16px;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #c92a2a;
+}
+
+.registration-form input.input-invalid,
+.registration-form select.input-invalid {
+  border-color: #c92a2a;
+  background-color: #fff5f5;
+
+/* ===============================================
    ABOUT PAGE SECTIONS
    =============================================== */
 .about-section {
