@@ -6,7 +6,6 @@
   <title>Computer Force - Register</title>
   <link rel="icon" href="images/computer_force_favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
-  <script src="js/search.js"></script>
 </head>
 <body>
   <header>
@@ -44,74 +43,91 @@
         <p>Please complete the following form to register for an account on our website.</p>
       </section>
 
-      <section>
-        <form action="register.php" method="POST" class="registration-form">
-          <fieldset>
-            <p class="form-note">Fields marked with <strong>*</strong> are required.</p>
+      <form id="registration-form" class="registration-form" novalidate>
+        <fieldset>
+          <p class="form-note">Fields marked with <strong>*</strong> are required.</p>
 
-            <!-- Account Info -->
-            <label for="username">Username *</label>
-            <input type="text" id="username" name="username" required>
+          <label for="username">Username *</label>
+          <input type="text" id="username" name="username" minlength="4" maxlength="20" pattern="[A-Za-z0-9_]{4,20}" placeholder="4–20 letters, numbers, or underscores" autocomplete="username" required>
+          <span class="field-error" id="err-username"></span>
 
-            <label for="email">Email Address *</label>
-            <input type="email" id="email" name="email" required>
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="e.g. alex@example.com.au" autocomplete="email" required>
+          <span class="field-error" id="err-email"></span>
 
-            <label for="password">Password *</label>
-            <input type="password" id="password" name="password" required>
+          <label for="password">Password *</label>
+          <input type="password" id="password" name="password" minlength="8" placeholder="Minimum 8 characters (1 uppercase, 1 number)" autocomplete="new-password" required>
+          <span class="field-error" id="err-password"></span>
 
-            <label for="confirm-password">Confirm Password *</label>
-            <input type="password" id="confirm-password" name="confirm_password" required>
+          <label for="confirm-password">Confirm Password *</label>
+          <input type="password" id="confirm-password" name="confirm-password" minlength="8" placeholder="Re-enter your password" autocomplete="new-password" required>
+          <span class="field-error" id="err-confirm-password"></span>
 
-            <!-- Personal Info -->
-            <label for="first-name">First name *</label>
-            <input type="text" id="first-name" name="first_name" required>
+          <label for="first-name">First Name *</label>
+          <input type="text" id="first-name" name="first-name" pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s'\-]{2,40}" placeholder="e.g. Alex" autocomplete="given-name" required>
+          <span class="field-error" id="err-first-name"></span>
 
-            <label for="surname">Surname *</label>
-            <input type="text" id="surname" name="surname" required>
+          <label for="surname">Surname *</label>
+          <input type="text" id="surname" name="surname" pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s'\-]{2,40}" placeholder="e.g. Taylor" autocomplete="family-name" required>
+          <span class="field-error" id="err-surname"></span>
 
-            <label for="gender">Gender *</label>
-            <select id="gender" name="gender" required>
-              <option value="">Select</option>
-              <option value="male">Male</option>
-              <option value="female">Female</option>
-            </select>
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender">
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+          </select>
 
-            <label for="dob">Date of Birth</label>
-            <input type="date" id="dob" name="dob">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob" max="2010-12-31">
+          <span class="field-error" id="err-dob"></span>
 
-            <!-- Address Info -->
-            <label for="address">Address *</label>
-            <input type="text" id="address" name="address" required>
+          <label for="address">Address *</label>
+          <input type="text" id="address" name="address" minlength="5" placeholder="e.g. 100 Main Road" autocomplete="street-address" required>
+          <span class="field-error" id="err-address"></span>
 
-            <label for="suburb">Suburb *</label>
-            <input type="text" id="suburb" name="suburb" required>
+          <label for="suburb">Suburb *</label>
+          <input type="text" id="suburb" name="suburb" minlength="2" placeholder="e.g. Parramatta" autocomplete="address-level2" required>
+          <span class="field-error" id="err-suburb"></span>
 
-            <label for="postcode">Postcode *</label>
-            <input type="text" id="postcode" name="postcode" pattern="\d{4}" maxlength="4" placeholder="e.g. 4101" required>
+          <label for="postcode">Postcode *</label>
+          <input type="text" id="postcode" name="postcode" inputmode="numeric" pattern="\d{4}" maxlength="4" placeholder="4 digits (e.g. 2150)" autocomplete="postal-code" required>
+          <span class="field-error" id="err-postcode"></span>
 
-            <label for="state">State *</label>
-            <select id="state" name="state" required>
-              <option value="">Select</option>
-              <option value="ACT">ACT</option>
-              <option value="NSW">NSW</option>
-              <option value="NT">NT</option>
-              <option value="QLD">QLD</option>
-              <option value="SA">SA</option>
-              <option value="TAS">TAS</option>
-              <option value="VIC">VIC</option>
-              <option value="WA">WA</option>
-            </select>
+          <label for="state">State *</label>
+          <select id="state" name="state" required>
+            <option value="">Select a state</option>
+            <option value="ACT">ACT</option>
+            <option value="NSW">NSW</option>
+            <option value="NT">NT</option>
+            <option value="QLD">QLD</option>
+            <option value="SA">SA</option>
+            <option value="TAS">TAS</option>
+            <option value="VIC">VIC</option>
+            <option value="WA">WA</option>
+          </select>
+          <span class="field-error" id="err-state"></span>
 
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="e.g. 0412345678">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" inputmode="numeric" maxlength="10" placeholder="Optional — 10 digits (e.g. 0412345678)" autocomplete="tel">
+          <span class="field-error" id="err-phone"></span>
 
-            <!-- Actions -->
-            <div class="form-actions">
-              <button type="reset">Clear</button>
-              <button type="submit" class="hover-arrow">Register</button>
-            </div>
-          </fieldset>
-        </form>
+          <div class="form-actions">
+            <button type="reset" id="register-reset-btn">Clear</button>
+            <button type="submit" class="hover-arrow">Register</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <!-- Registration Confirmation Card -->
+      <section id="register-confirmation" class="about-section" hidden>
+        <span class="hero-tag">ACCOUNT CREATED</span>
+        <h2 style="margin-top: 12px;">Welcome to Computer Force!</h2>
+        <p id="reg-confirmation-details"></p>
+        <ul class="overview-highlights" id="reg-confirmation-meta"></ul>
+        <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="products.html" class="hero-cta hover-arrow">Start Shopping</a>
+          <button type="button" id="register-another-btn" class="button-secondary" style="flex: 0 1 auto;">Register Another Account</button>
+        </div>
       </section>
     </main>
 
@@ -130,7 +146,6 @@
         </tr>
       </table>
     </aside>
-    
   </div>
 
   <footer>
@@ -139,5 +154,7 @@
       <img src="images/computer_force_logo_white_522.svg" alt="Computer Force Logo">
     </a>
   </footer>
+
+  <script src="js/search.js"></script>
 </body>
 </html>
