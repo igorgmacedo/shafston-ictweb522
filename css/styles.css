@@ -826,6 +826,7 @@ a:target,
 .registration-form select.input-invalid {
   border-color: #c92a2a;
   background-color: #fff5f5;
+}
 
 /* ===============================================
    ABOUT PAGE SECTIONS
